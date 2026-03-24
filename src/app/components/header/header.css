@@ -1,0 +1,28 @@
+nav {
+  display: flex;
+  justify-content: space-between;
+  background: rgb(91, 148, 48);
+  color: white;
+  padding: 10px;
+}
+
+ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+.active {
+  color: yellow;
+  font-weight: bold;
+}
+li {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* 🔥 Hover Effect */
+li:hover {
+  color: orange;
+  transform: scale(1.1);
+  font-weight: bold;
+}
